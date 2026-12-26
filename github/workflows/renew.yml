@@ -1,5 +1,4 @@
 name: Katabump Auto Renew
-
 on:
   schedule:
     # اجرای خودکار هر ۳ روز یک‌بار
